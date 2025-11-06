@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\yputra\\Desktop\\apiloginWES_TEST\\apiloginWES_TEST\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.apiloginWES_TEST.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.apiloginWES_TEST.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.apiloginWES_TEST.props",
+      "PackagePath": "build\\apiloginWES_TEST.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.apiloginWES_TEST.props",
+      "PackagePath": "buildMultiTargeting\\apiloginWES_TEST.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.apiloginWES_TEST.props",
+      "PackagePath": "buildTransitive\\apiloginWES_TEST.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

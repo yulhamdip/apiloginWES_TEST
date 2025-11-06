@@ -1,0 +1,47 @@
+### Test Login with Username
+POST https://localhost:7056/api/users-trial/login
+Content-Type: application/json
+
+{
+    "username": "admin",
+    "password": "12345"
+}
+
+### Test Login with Email
+POST https://localhost:7056/api/users-trial/login
+Content-Type: application/json
+
+{
+    "email": "admin@test.com",
+    "password": "12345"
+}
+
+### Test Login with User Email
+POST https://localhost:7056/api/users-trial/login
+Content-Type: application/json
+
+{
+    "email": "user@test.com",
+    "password": "12345"
+}
+
+### Test Login with Guest Email
+POST https://localhost:7056/api/users-trial/login
+Content-Type: application/json
+
+{
+    "email": "guest@test.com",
+    "password": "12345"
+}
+
+### Test Invalid Login
+POST https://localhost:7056/api/users-trial/login
+Content-Type: application/json
+
+{
+    "email": "invalid@test.com",
+    "password": "wrongpass"
+}
+
+### Get All Users (to see the data structure)
+GET https://localhost:7056/api/users-trial

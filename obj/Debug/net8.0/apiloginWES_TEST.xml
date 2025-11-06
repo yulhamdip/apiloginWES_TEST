@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>apiloginWES_TEST</name>
+    </assembly>
+    <members>
+        <member name="M:UserManagementApi.Controllers.UsersController.GetUsers">
+            <summary>
+            Get all users
+            </summary>
+            <returns>List of users</returns>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UsersController.GetUser(System.String)">
+            <summary>
+            Get user by username
+            </summary>
+            <param name="username">Username to find</param>
+            <returns>User information</returns>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UsersController.Login(apiloginWES_TEST.Models.LoginRequest)">
+            <summary>
+            Login user
+            </summary>
+            <param name="loginRequest">Login credentials</param>
+            <returns>Login response with user information</returns>
+            <remarks>
+            Sample request:
+                POST /api/users-trial/login
+                {
+                    "username": "user1",
+                    "password": "password1"
+                }
+                
+                OR login with email:
+                {
+                    "email": "user1@example.com",
+                    "password": "password1"
+                }
+            </remarks>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UsersController.GenerateToken(apiloginWES_TEST.Models.User)">
+            <summary>
+            Generate a simple token (you can replace this with JWT)
+            </summary>
+            <param name="user">User to generate token for</param>
+            <returns>Token string</returns>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UsersController.UpdateAllUsers(System.Collections.Generic.List{apiloginWES_TEST.Models.User})">
+            <summary>
+            Replace entire user list
+            </summary>
+            <param name="users">Updated list of users</param>
+            <returns>Success status</returns>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UsersController.AddUser(apiloginWES_TEST.Models.User)">
+            <summary>
+            Add a new user
+            </summary>
+            <param name="user">User to add</param>
+            <returns>Created user</returns>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UsersController.UpdateUser(System.String,apiloginWES_TEST.Models.User)">
+            <summary>
+            Update an existing user
+            </summary>
+            <param name="username">Username to update</param>
+            <param name="user">Updated user information</param>
+            <returns>Success status</returns>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UsersController.DeleteUser(System.String)">
+            <summary>
+            Delete a user
+            </summary>
+            <param name="username">Username to delete</param>
+            <returns>Success status</returns>
+        </member>
+    </members>
+</doc>

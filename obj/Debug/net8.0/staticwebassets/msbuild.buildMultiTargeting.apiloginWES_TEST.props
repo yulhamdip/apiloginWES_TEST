@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\apiloginWES_TEST.props" />
+</Project>

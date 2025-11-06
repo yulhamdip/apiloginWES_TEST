@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "pPGVzkI3JC38X3TpFEGyOZGuQ9R/wjxcVaOmSX5jju4=",
+  "Source": "apiloginWES_TEST",
+  "BasePath": "_content/apiloginWES_TEST",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "apiloginWES_TEST\\wwwroot",
+      "Source": "apiloginWES_TEST",
+      "ContentRoot": "C:\\Users\\yputra\\Desktop\\apiloginWES_TEST\\apiloginWES_TEST\\wwwroot\\",
+      "BasePath": "_content/apiloginWES_TEST",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}

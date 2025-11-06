@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/apiloginWES_TEST/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-yAl9OoC4ZrxmepU7fNDr18CFYZvpSt4Vau6Dih\u002BlHYg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"8338"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022yAl9OoC4ZrxmepU7fNDr18CFYZvpSt4Vau6Dih\u002BlHYg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 03 Sep 2025 05:43:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/apiloginWES_TEST/index.sf9crppj3v.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"sf9crppj3v"},{"Name":"integrity","Value":"sha256-yAl9OoC4ZrxmepU7fNDr18CFYZvpSt4Vau6Dih\u002BlHYg="},{"Name":"label","Value":"_content/apiloginWES_TEST/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"8338"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022yAl9OoC4ZrxmepU7fNDr18CFYZvpSt4Vau6Dih\u002BlHYg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 03 Sep 2025 05:43:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>
